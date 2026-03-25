@@ -5,6 +5,7 @@ import { Saludo } from './components/Saludo.jsx'
 import { Padre } from './components/Padre.jsx'
 import { Contador } from './components/Contador.jsx'
 import { Efecto } from './components/Efecto.jsx'
+import Game from './components/Totito.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -17,6 +18,8 @@ createRoot(document.getElementById('root')).render(
     <Contador />
 
     <Efecto />
+
+    <Game />
     
   </StrictMode>,
 )
